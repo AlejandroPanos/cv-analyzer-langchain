@@ -8,4 +8,5 @@ dependencies = [
     "langchain>=1.7.1",
     "langchain-openai>=1.8.11",
     "pypdf2>=3.0.1",
+    "streamlit>=1.69.0",
 ]
